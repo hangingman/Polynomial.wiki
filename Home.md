@@ -4,10 +4,10 @@
 
 * このパッケージは、GNU General Public License (GPL) の下で自由に配布されています。詳細は [http://www.gnu.org/copyleft/gpl.html](http://www.gnu.org/copyleft/gpl.html) を参照してください。
 * **多項式に関連するクラス**:
-    * **Polynomial**: 1変数の多項式
-    * **PolynomialM**: 多変数の多項式
-    * **RationalPoly**: 1変数の有理多項式
-    * **RationalPolyM**: 多変数の有理多項式
+    * [**Polynomial**](./Polynomial): 1変数の多項式
+    * [**PolynomialM**](./PolynomialM): 多変数の多項式
+    * [**RationalPoly**](./RationalPoly): 1変数の有理多項式
+    * [**RationalPolyM**](./RationalPolyM): 多変数の有理多項式
 * **係数**:
     * デフォルトでは、係数は **Integer** または **Float** です。また、**Z/pZ (p:素数)** にも対応しています。
     * `require "rational"` または `require "complex"` を利用することで、**Rational**（有理数）や **Complex**（複素数）を使用することができます。
